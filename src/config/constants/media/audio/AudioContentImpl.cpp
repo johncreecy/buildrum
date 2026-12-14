@@ -69,16 +69,16 @@ void AudioContentImpl::setMusicTracks()
     MusicTrackProperties track4;
 
     track1.musicTrackId = "GameScene1";
-    track1.fileName = "Electro-punk-action-background-music.mp3";
+    track1.fileName = "music_game_1.mp3";
 
     track2.musicTrackId = "GameScene2";
-    track2.fileName = "Terra-incognita-instrumental-background-music.mp3";
+    track2.fileName = "music_game_2.mp3";
 
     track3.musicTrackId = "GameScene3";
-    track3.fileName = "Psychedelic-trip-electronic-music-beat.mp3";
+    track3.fileName = "music_game_3.mp3";
 
     track4.musicTrackId = "MainMenu";
-    track4.fileName = "Casual-friday_electronic-beat-music.mp3";
+    track4.fileName = "music_menu.mp3";
 
     mMusicTracks.push_back(track1);
     mMusicTracks.push_back(track2);

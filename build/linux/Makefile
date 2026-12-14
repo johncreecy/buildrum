@@ -52,7 +52,7 @@ UTIL_DIR=util
 # define any directories containing header files other than /usr/include
 #
 INCLUDES =-I/usr/include/SDL2/ \
--I/home/jcreecy/code/buildrum/ \
+-I. \
 -I $(HEADER_DIR)/$(CONFIG_DIR) \
 -I $(HEADER_DIR)/$(CONSTANTS_ACTORS_DIR) \
 -I $(HEADER_DIR)/$(CONSTANTS_MEDIA_ENVIRONMENT_DIR) \
