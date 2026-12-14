@@ -16,7 +16,7 @@ One cannot "win" Buildrum.
 - Menu/UI system (buttons, labels, grid cells, build and action menus)
 - Sprite-sheet, font and audio managers
 - Tile world with a minimap, weighted pathfinding and a build/timer system
-- Build files for Linux, macOS and Android (`build/`)
+- Build files for Linux and macOS (`build/`)
 
 ## Assets are not included
 
@@ -77,12 +77,12 @@ Stage your assets in a `files/` directory (see above) and run from the directory
 ./Buildrum.bin
 ```
 
-The macOS Makefile is in `build/mac_osx/` and the Android build scripts are in `build/android_build_container/`. Both were last used in 2017 and are likely out of date.
+The macOS Makefile is in `build/mac_osx/`. It was last used in 2017 and is likely out of date.
 
 ## Controls
 
 - **Mouse or touch:** click or tap the on-screen Move and Build buttons to switch between camera movement and build mode, and click or tap the map to build.
-- **Touch only** (the Android build): in move mode, drag to scroll the map with momentum, and pinch to zoom.
+- **Touch only:** in move mode, drag to scroll the map with momentum, and pinch to zoom.
 - **Keyboard:** arrow keys scroll the map, and `1` / `2` zoom in and out (see `src/input/InputEventManager.cpp`).
 
 ## License
